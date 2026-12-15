@@ -1,5 +1,5 @@
 
-# Hi, I'm Karzan Mohamadzadeh 👋
+# Hi, I'm Karzan Mohammadzadeh 👋
 
 ### Backend Developer · ASP.NET Core · .NET
 
