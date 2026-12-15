@@ -1,4 +1,4 @@
-::: {align="center"}
+
 # Hi, I'm Karzan Mohamadzadeh 👋
 
 ### Backend Developer · ASP.NET Core · .NET
